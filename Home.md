@@ -1,6 +1,6 @@
 ## ━ How to get started?
 
-1. Head over to Assetify.webserver's [webserver branch](https://github.com/ov-sa/Assetify.webserver/tree/webserver) and download the latest build.
+1. Downloaded Assetify.webserver's latest [build](https://github.com/ov-sa/Assetify.webserver/archive/refs/heads/webserver.zip).
 2. Make sure you've latest [NodeJS](https://nodejs.org/en/download/current) version installed.
 3. Extract the Assetify.webserver to your desired location.
 4. Navigate to Assetify.webserver folder via command line (For example: `cd Desktop/Assetify.webserver`).
