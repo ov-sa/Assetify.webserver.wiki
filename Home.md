@@ -5,4 +5,4 @@
 3. Extract the Assetify.webserver to your desired location.
 4. Navigate to Assetify.webserver folder via command line (For example: `cd Desktop/Assetify.webserver`).
 5. Execute `npm install && npm run start` in the command line once successfully navigated. 
-6. Start Assetify.library, it'd automatically detect the webserver instance and initiate and connection.
+6. Start Assetify.library, it'd automatically detect the webserver instance and initiate a connection.
